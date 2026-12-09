@@ -1,0 +1,86 @@
+rules_version = '2';
+// Shwapno Smart Shopping - Firestore security rules (copy into Firebase console > Firestore > Rules > Publish)
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    // Keep this list the same as AppConfig.adminEmails in lib/core/config.dart
+    function isAdmin() { return signedIn() && request.auth.token.email in ['admin@shwapno.com']; }
+    function isMe(uid) { return signedIn() && request.auth.uid == uid; }
+    function onlyChanges(keys) { return request.resource.data.diff(resource.data).affectedKeys().hasOnly(keys); }
+
+    // Catalogue + offers: anyone can read, only admin edits.
+    // Customers may only reduce/restore stock when they place an order (transaction).
+    match /products/{id} {
+      allow read: if true;
+      allow create, delete: if isAdmin();
+      allow update: if isAdmin() || (signedIn() && onlyChanges(['stock', 'sold']) && request.resource.data.stock >= 0);
+    }
+    match /offers/{id} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+    // Compressed catalogue photos are separate from list snapshots.
+    // No Firebase Storage bucket or billing upgrade is required.
+    match /media/{id} {
+      allow read: if true;
+      allow create, update: if isAdmin()
+        && request.resource.data.keys().hasOnly(['data', 'contentType'])
+        && request.resource.data.data is string
+        && request.resource.data.data.size() <= 300400
+        && request.resource.data.contentType == 'image/jpeg';
+      allow delete: if isAdmin();
+    }
+
+    // Mobile number -> account (used for "login with phone" and duplicate-phone check)
+    match /phones/{phone} {
+      allow get: if true;
+      allow list: if isAdmin();
+      allow create: if signedIn() && request.resource.data.uid == request.auth.uid;
+      allow update, delete: if isAdmin();
+    }
+
+    match /users/{uid} {
+      allow read: if isMe(uid) || isAdmin();
+      allow create: if isMe(uid) && request.resource.data.points == 0
+                    && (request.resource.data.role == 'customer' || isAdmin());
+      // customers cannot change their role/email or give themselves points
+      allow update: if isAdmin() || (isMe(uid)
+                    && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['role', 'email'])
+                    && request.resource.data.points <= resource.data.points);
+      allow delete: if isAdmin();
+    }
+
+    match /carts/{uid} {
+      allow read, write: if isMe(uid);
+    }
+
+    match /orders/{id} {
+      allow read: if isAdmin() || (signedIn() && resource.data.uid == request.auth.uid);
+      allow create: if signedIn() && request.resource.data.uid == request.auth.uid && request.resource.data.status == 'placed';
+      allow update: if isAdmin() || (signedIn() && resource.data.uid == request.auth.uid
+                    && onlyChanges(['refundStatus', 'cancelRequested', 'cancelReason']));
+      allow delete: if false;
+    }
+
+    match /refunds/{id} {
+      allow read: if isAdmin() || (signedIn() && resource.data.uid == request.auth.uid);
+      allow create: if signedIn() && request.resource.data.uid == request.auth.uid && request.resource.data.status == 'requested';
+      allow update, delete: if isAdmin();
+    }
+
+    // to = user id, 'all' (every customer) or 'admins'
+    match /notifications/{id} {
+      allow read: if isAdmin() || (signedIn() && (resource.data.to == request.auth.uid || resource.data.to == 'all'));
+      allow create: if signedIn();
+      allow update, delete: if isAdmin();
+    }
+
+    // One-time codes: only the owner can read them. The rider never sees the delivery code;
+    // the order stores only a SHA-256 hash of it.
+    match /otps/{id} {
+      allow read, update: if signedIn() && resource.data.uid == request.auth.uid;
+      allow create: if signedIn();
+      allow delete: if isAdmin();
+    }
+  }
+}

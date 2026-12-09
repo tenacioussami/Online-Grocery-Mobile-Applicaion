@@ -1,0 +1,4 @@
+{
+  "GEMINI_MODEL": "gemini-3.5-flash-lite",
+  "APP_CHECK_WEB_SITE_KEY": "PASTE_PUBLIC_RECAPTCHA_V3_SITE_KEY_HERE"
+}

@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Bazar-Sodai — Full app",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart"
+    },
+    {
+      "name": "Bazar-Sodai — Offline UI preview",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/ui_preview.dart"
+    }
+  ]
+}

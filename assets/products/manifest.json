@@ -1,0 +1,722 @@
+[
+  {
+    "id": "P1001",
+    "brand": "",
+    "name": "Potato (Diamond)",
+    "unit": "1 kg",
+    "category": "veg",
+    "asset": "assets/products/p1001.png",
+    "dimensions": [
+      386,
+      420
+    ],
+    "bytes": 89370,
+    "source_page": "https://farmersbestbd.com/shop/vegetable-fruit/fresh-vegetables/new-alu-1-kg/",
+    "source_image": "https://farmersbestbd.com/wp-content/uploads/2020/08/FVFV01-1000.png",
+    "source_name": "Potato (New)",
+    "match": "product photo; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1002",
+    "brand": "",
+    "name": "Deshi Onion",
+    "unit": "1 kg",
+    "category": "veg",
+    "asset": "assets/products/p1002.png",
+    "dimensions": [
+      386,
+      420
+    ],
+    "bytes": 119219,
+    "source_page": "https://farmersbestbd.com/shop/vegetable-fruit/fresh-vegetables/new-onion-deshi-copy/",
+    "source_image": "https://farmersbestbd.com/wp-content/uploads/2020/11/FVFV26-500-1.png",
+    "source_name": "New Onion (Deshi) (1 KG)",
+    "match": "product photo; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1003",
+    "brand": "",
+    "name": "Tomato",
+    "unit": "500 g",
+    "category": "veg",
+    "asset": "assets/products/p1003.png",
+    "dimensions": [
+      386,
+      420
+    ],
+    "bytes": 72084,
+    "source_page": "https://farmersbestbd.com/shop/vegetable-fruit/fresh-vegetables/tomato-500-gm/",
+    "source_image": "https://farmersbestbd.com/wp-content/uploads/2020/08/FVFV30-1000-1.png",
+    "source_name": "Red Tomato",
+    "match": "product photo; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1004",
+    "brand": "",
+    "name": "Sagor Banana",
+    "unit": "12 pcs",
+    "category": "veg",
+    "asset": "assets/products/p1004.png",
+    "dimensions": [
+      386,
+      420
+    ],
+    "bytes": 87325,
+    "source_page": "https://farmersbestbd.com/shop/vegetable-fruit/fresh-fruits/sagor-banana-6pcs/",
+    "source_image": "https://farmersbestbd.com/wp-content/uploads/2020/08/FVFF01-001-1.png",
+    "source_name": "Banana (Shagor)",
+    "match": "product photo; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1005",
+    "brand": "",
+    "name": "Fuji Apple",
+    "unit": "1 kg",
+    "category": "veg",
+    "asset": "assets/products/p1005.png",
+    "dimensions": [
+      386,
+      420
+    ],
+    "bytes": 85077,
+    "source_page": "https://farmersbestbd.com/shop/vegetable-fruit/fresh-fruits/fuji-apple/",
+    "source_image": "https://farmersbestbd.com/wp-content/uploads/2023/12/china-fuji-apple-50-gm-1-kg.png",
+    "source_name": "Fuji Apple",
+    "match": "product photo; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1006",
+    "brand": "",
+    "name": "Green Chilli",
+    "unit": "250 g",
+    "category": "veg",
+    "asset": "assets/products/p1006.png",
+    "dimensions": [
+      386,
+      420
+    ],
+    "bytes": 66461,
+    "source_image": "https://farmersbestbd.com/wp-content/uploads/2020/08/FVFV18-1000.png",
+    "source_page": "https://farmersbestbd.com/?p=4571",
+    "source_name": "Kacha Morich",
+    "match": "Representative loose green-chilli photograph",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1007",
+    "brand": "",
+    "name": "Broiler Chicken (Skin-on)",
+    "unit": "1 kg",
+    "category": "meat",
+    "asset": "assets/products/p1007.png",
+    "dimensions": [
+      386,
+      420
+    ],
+    "bytes": 54212,
+    "source_page": "https://farmersbestbd.com/shop/meat-fish/meat-poultry/bengal-meat-whole-chicken-skin-1kg/",
+    "source_image": "https://farmersbestbd.com/wp-content/uploads/2020/09/MFMP33-1300-1-1.png",
+    "source_name": "Bengal Meat Whole Chicken (skin-on)",
+    "match": "product photo; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1008",
+    "brand": "",
+    "name": "Rui Fish (Cut)",
+    "unit": "1 kg",
+    "category": "meat",
+    "asset": "assets/products/p1008.jpg",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "bytes": 375565,
+    "source_page": "https://riverfish.com.bd/",
+    "source_image": "https://riverfish.com.bd/cdn/shop/files/5a4f085897785bdc88a4bf4b47986748.jpg?v=1743167313&width=1024",
+    "source_name": "Rui fish cut Bangladesh shwapno",
+    "match": "product photo; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1009",
+    "brand": "",
+    "name": "Beef (Bone-in)",
+    "unit": "1 kg",
+    "category": "meat",
+    "asset": "assets/products/p1009.jpg",
+    "dimensions": [
+      250,
+      250
+    ],
+    "bytes": 19670,
+    "source_page": "https://mudi24seven.com/index.php?route=product/search&search=Beef",
+    "source_image": "https://mudi24seven.com/image/cache/catalog/Mudi24Seven/Meat-Fish/Meat/beef-bone-in-1-kg-250x250w.jpeg",
+    "source_name": "Beef Bone in (Net Weight ± 50 gm) 1 kg",
+    "match": "product photo; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1010",
+    "brand": "",
+    "name": "Hilsa (Ilish) 900 g-1 kg",
+    "unit": "1 pc",
+    "category": "meat",
+    "asset": "assets/products/p1010.jpg",
+    "dimensions": [
+      1000,
+      1000
+    ],
+    "bytes": 77051,
+    "source_page": "https://baticrom.com/product/hilsha-fish-whole-bangladesh-900990gm",
+    "source_image": "https://baticrom.com/public/medies/Jan_2023/1674262068.63cb3634211c2.jpg",
+    "source_name": "Whole Hilsha Fish 900–990g",
+    "match": "product photo; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1011",
+    "brand": "Aarong Dairy",
+    "name": "Pasteurized Liquid Milk",
+    "unit": "1 L",
+    "category": "dairy",
+    "asset": "assets/products/p1011.jpg",
+    "dimensions": [
+      386,
+      420
+    ],
+    "bytes": 15327,
+    "source_page": "https://farmersbestbd.com/shop/daily-essentials/dairy-cheese-eggs/aarong-pasteurized-milk-1000ml/",
+    "source_image": "https://farmersbestbd.com/wp-content/uploads/2020/08/Aarong-Pasteurized-Milk.jpg",
+    "source_name": "Aarong Pasteurized Milk",
+    "match": "product photo; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1012",
+    "brand": "",
+    "name": "Farm Fresh Brown Eggs",
+    "unit": "12 pcs",
+    "category": "dairy",
+    "asset": "assets/products/p1012.jpg",
+    "dimensions": [
+      500,
+      390
+    ],
+    "bytes": 49182,
+    "source_page": "https://images.unsplash.com/photo-1506976785307-8732e854ad03",
+    "source_image": "local:assets/images/eggs.jpg",
+    "source_name": "Brown eggs",
+    "match": "Representative loose brown-egg photograph",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1013",
+    "brand": "Danish",
+    "name": "Full Cream Milk Powder",
+    "unit": "500 g",
+    "category": "dairy",
+    "asset": "assets/products/p1013.png",
+    "dimensions": [
+      600,
+      600
+    ],
+    "bytes": 269144,
+    "source_page": "https://agorasuperstores.com/product-details/danish-ifcmilk?prod_id=10002812",
+    "source_image": "https://agorastorageacount.blob.core.windows.net/img/product/10002812.png",
+    "source_name": "Danish Full Cream Milk Powder 500g",
+    "match": "product photo; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1014",
+    "brand": "Aarong Dairy",
+    "name": "Sweet Curd (Mishti Doi)",
+    "unit": "500 g",
+    "category": "dairy",
+    "asset": "assets/products/p1014.jpg",
+    "dimensions": [
+      1000,
+      1000
+    ],
+    "bytes": 99174,
+    "source_page": "https://adibastore.com/",
+    "source_image": "https://adibastore.com/public/uploads/all/9gNsx5qeUPaIEj0zSCR3xUvv5zvXY8dGw4Rhkb0R.jpg",
+    "source_name": "Aarong dairy sweet curd mishti doi 500g",
+    "match": "product photo; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1015",
+    "brand": "Bakeman's",
+    "name": "Sandwich Bread",
+    "unit": "400 g",
+    "category": "snacks",
+    "asset": "assets/products/p1015.jpg",
+    "dimensions": [
+      640,
+      640
+    ],
+    "bytes": 52528,
+    "source_page": "https://cakebee.in/products/sandwich-bread",
+    "source_image": "https://cakebee.in/cdn/shop/products/SandwichBread.jpg?v=1673689397",
+    "source_name": "Sandwich bread",
+    "match": "Representative bread photo; seed brand/pack not verified",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1016",
+    "brand": "Olympic",
+    "name": "Energy Plus Biscuit",
+    "unit": "240 g",
+    "category": "snacks",
+    "asset": "assets/products/p1016.png",
+    "dimensions": [
+      386,
+      420
+    ],
+    "bytes": 40556,
+    "source_page": "https://farmersbestbd.com/shop/pantry-basics/branded-snacks/olympic-premium-energy-plus-biscuit-240gm/",
+    "source_image": "https://farmersbestbd.com/wp-content/uploads/2020/09/PFSC37-240.png",
+    "source_name": "Olympic Premium Energy Plus Biscuit",
+    "match": "product photo; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1017",
+    "brand": "Pran",
+    "name": "Mr. Noodles Magic Masala (8 pack)",
+    "unit": "496 g",
+    "category": "snacks",
+    "asset": "assets/products/p1017.jpg",
+    "dimensions": [
+      386,
+      420
+    ],
+    "bytes": 20755,
+    "source_page": "https://farmersbestbd.com/shop/pantry-basics/noodles-and-pasta/mr-noodles-magic-masala-easy-instant/",
+    "source_image": "https://farmersbestbd.com/wp-content/uploads/2021/06/PFNP43-08.jpg",
+    "source_name": "Mr. Noodles Magic Masala Easy Instant",
+    "match": "product photo; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1018",
+    "brand": "Mum",
+    "name": "Drinking Water",
+    "unit": "1.5 L",
+    "category": "bev",
+    "asset": "assets/products/p1018.png",
+    "dimensions": [
+      386,
+      420
+    ],
+    "bytes": 61909,
+    "source_image": "https://farmersbestbd.com/wp-content/uploads/2020/10/PFBE50-500.png",
+    "source_page": "https://farmersbestbd.com/shop/pantry-basics/beverages/mum-drinking-water-500ml/",
+    "source_name": "Mum Drinking Water 500ml",
+    "match": "Representative MUM bottle photograph; source pack 500ml, sample SKU 1.5L",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1019",
+    "brand": "Pran",
+    "name": "Frooto Mango Juice",
+    "unit": "1 L",
+    "category": "bev",
+    "asset": "assets/products/p1019.jpg",
+    "dimensions": [
+      250,
+      250
+    ],
+    "bytes": 7746,
+    "source_page": "https://mudi24seven.com/index.php?route=product/search&search=Frooto",
+    "source_image": "https://mudi24seven.com/image/cache/catalog/Mudi24Seven/Beverages/Juice/Pran-frooto-1ltr-250x250.jpg",
+    "source_name": "PRAN Frooto Mango Fruit Drink 1 ltr",
+    "match": "product photo; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1020",
+    "brand": "Ispahani",
+    "name": "Mirzapore Best Leaf Tea",
+    "unit": "400 g",
+    "category": "bev",
+    "asset": "assets/products/p1020.png",
+    "dimensions": [
+      386,
+      420
+    ],
+    "bytes": 128538,
+    "source_page": "https://farmersbestbd.com/shop/daily-essentials/tea-coffee/ispahani-mirzapore-best-leaf-tea-400gm/",
+    "source_image": "https://farmersbestbd.com/wp-content/uploads/2021/01/Ispahani-Mirzapore-Best-Leaf-Tea.png",
+    "source_name": "Ispahani Mirzapore Best Leaf Tea",
+    "match": "product photo; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1021",
+    "brand": "Nescafe",
+    "name": "Classic Instant Coffee",
+    "unit": "50 g",
+    "category": "bev",
+    "asset": "assets/products/p1021.jpg",
+    "dimensions": [
+      386,
+      420
+    ],
+    "bytes": 15697,
+    "source_page": "https://farmersbestbd.com/shop/daily-essentials/tea-coffee/nescafe-classic-jar-100gm/",
+    "source_image": "https://farmersbestbd.com/wp-content/uploads/2020/08/NESCAFE-CLASSIC-Jar.jpg",
+    "source_name": "NESCAFE CLASSIC Jar",
+    "match": "product photo; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1022",
+    "brand": "",
+    "name": "Miniket Rice (Premium)",
+    "unit": "5 kg",
+    "category": "rice",
+    "asset": "assets/products/p1022.jpg",
+    "dimensions": [
+      500,
+      333
+    ],
+    "bytes": 64119,
+    "source_page": "https://images.unsplash.com/photo-1586201375761-83865001e31c",
+    "source_image": "local:assets/images/rice.jpg",
+    "source_name": "Rice grains",
+    "match": "Representative loose rice photograph",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1023",
+    "brand": "Pran",
+    "name": "Chinigura Aromatic Rice",
+    "unit": "1 kg",
+    "category": "rice",
+    "asset": "assets/products/p1023.webp",
+    "dimensions": [
+      1000,
+      800
+    ],
+    "bytes": 47760,
+    "source_image": "https://d2t8nl1y0ie1km.cloudfront.net/images/thumbs/65fa94d5115075f231ec4f69_Pran-Chinigura-Rice-1Kg_1.webp",
+    "source_page": "https://d2t8nl1y0ie1km.cloudfront.net/",
+    "source_name": "Chinigura Aromatic Rice",
+    "match": "product photograph; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1024",
+    "brand": "",
+    "name": "Masoor Dal (Red Lentil)",
+    "unit": "1 kg",
+    "category": "rice",
+    "asset": "assets/products/p1024.webp",
+    "dimensions": [
+      400,
+      400
+    ],
+    "bytes": 15916,
+    "source_page": "https://foodbhasha.com",
+    "source_image": "https://foodbhasha.com/img/masoor-dal.webp",
+    "source_name": "Raw red lentils",
+    "match": "Representative loose red-lentil photo",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1025",
+    "brand": "Fresh",
+    "name": "Refined Sugar",
+    "unit": "1 kg",
+    "category": "rice",
+    "asset": "assets/products/p1025.png",
+    "dimensions": [
+      386,
+      420
+    ],
+    "bytes": 112660,
+    "source_page": "https://farmersbestbd.com/shop/offers/special-grocery-offer/fresh-refined-sugar-1kg/",
+    "source_image": "https://farmersbestbd.com/wp-content/uploads/2020/08/WESS03-1000.png",
+    "source_name": "Fresh White Sugar",
+    "match": "product photo; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1026",
+    "brand": "Teer",
+    "name": "Fortified Soybean Oil",
+    "unit": "1 L",
+    "category": "rice",
+    "asset": "assets/products/p1026.jpg",
+    "dimensions": [
+      600,
+      600
+    ],
+    "bytes": 20104,
+    "source_page": "https://sindabad.com/teer-soybean-oil-pet-bottle-1-liter.html",
+    "source_image": "https://m2ce.sindabad.com/pub/media/catalog/product/t/e/teersoyabin1.jpg",
+    "source_name": "Teer Soybean Oil 1L",
+    "match": "product photo; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1027",
+    "brand": "Teer",
+    "name": "Fortified Soybean Oil",
+    "unit": "5 L",
+    "category": "rice",
+    "asset": "assets/products/p1027.webp",
+    "dimensions": [
+      640,
+      512
+    ],
+    "bytes": 9660,
+    "source_page": "https://www.shwapno.com/teer-soyabean-oil-5liter?lang=en",
+    "source_image": "https://d2t8nl1y0ie1km.cloudfront.net/images/thumbs/65fa94d3115075f231ec4f55_Teer-Soyabean-Oil-5L_1.webp?format=webp&width=600",
+    "source_name": "Teer Soybean Oil 5L",
+    "match": "product photo; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1028",
+    "brand": "Rupchanda",
+    "name": "Fortified Soybean Oil",
+    "unit": "2 L",
+    "category": "rice",
+    "asset": "assets/products/p1028.jpg",
+    "dimensions": [
+      386,
+      420
+    ],
+    "bytes": 10040,
+    "source_page": "https://farmersbestbd.com/shop/daily-essentials/edible-oil-sugar-spices/rupchanda-soyabean-oil-2ltr-2/",
+    "source_image": "https://farmersbestbd.com/wp-content/uploads/2020/08/EEOS01-2000.jpg",
+    "source_name": "Rupchanda Soyabean Oil 2 ltr",
+    "match": "product photo; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1029",
+    "brand": "Radhuni",
+    "name": "Pure Mustard Oil",
+    "unit": "1 L",
+    "category": "rice",
+    "asset": "assets/products/p1029.webp",
+    "dimensions": [
+      1000,
+      800
+    ],
+    "bytes": 17598,
+    "source_image": "https://d2t8nl1y0ie1km.cloudfront.net/images/thumbs/66813503f077212bd74ef2d0_Radhuni-Mustard-Oil-1L_1.webp?format=webp&width=1200",
+    "source_page": "https://d2t8nl1y0ie1km.cloudfront.net/",
+    "source_name": "Pure Mustard Oil",
+    "match": "product photograph; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1030",
+    "brand": "Ifad",
+    "name": "Atta (Whole Wheat Flour)",
+    "unit": "2 kg",
+    "category": "rice",
+    "asset": "assets/products/p1030.jpg",
+    "dimensions": [
+      250,
+      250
+    ],
+    "bytes": 12052,
+    "source_page": "https://mudi24seven.com/index.php?route=product/search&search=Ifad",
+    "source_image": "https://mudi24seven.com/image/cache/catalog/Mudi24Seven/Grocery/Atta%20Maida%20Suji%20N%20Semai/Ifad/Ifad-Atta-2-Kg-250x250.jpg",
+    "source_name": "Ifad Atta 2 Kg",
+    "match": "product photo; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1031",
+    "brand": "ACI",
+    "name": "Pure Salt",
+    "unit": "1 kg",
+    "category": "rice",
+    "asset": "assets/products/p1031.png",
+    "dimensions": [
+      386,
+      420
+    ],
+    "bytes": 102371,
+    "source_page": "https://farmersbestbd.com/shop/offers/special-grocery-offer/aci-pure-salt-1kg/",
+    "source_image": "https://farmersbestbd.com/wp-content/uploads/2020/08/WESS01-1000-.png",
+    "source_name": "ACI Pure Salt 1KG",
+    "match": "product photo; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1032",
+    "brand": "Radhuni",
+    "name": "Turmeric Powder",
+    "unit": "200 g",
+    "category": "rice",
+    "asset": "assets/products/p1032.jpg",
+    "dimensions": [
+      500,
+      500
+    ],
+    "bytes": 64798,
+    "source_page": "https://rumisupermarket.com.au/products/radhuni-turmeric-powder-200gm",
+    "source_image": "https://rumisupermarket.com.au/cdn/shop/files/Radhuni-Turmeric-Powder-200Gm.jpg?v=1724738398&width=500",
+    "source_name": "Radhuni Turmeric Powder 200g",
+    "match": "product photo; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1033",
+    "brand": "Lux",
+    "name": "Soft Touch Beauty Soap",
+    "unit": "100 g",
+    "category": "care",
+    "asset": "assets/products/p1033.jpg",
+    "dimensions": [
+      250,
+      250
+    ],
+    "bytes": 10012,
+    "source_page": "https://mudi24seven.com/index.php?route=product/search&search=Lux",
+    "source_image": "https://mudi24seven.com/image/cache/catalog/Mudi24Seven/Beauty%20Care/Unilever/Lux%20Pink%20soap%20bar%2075%20g-250x250w.JPG",
+    "source_name": "Lux Soap Bar Soft Touch 100 gm",
+    "match": "product photo; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1034",
+    "brand": "Sunsilk",
+    "name": "Thick & Long Shampoo",
+    "unit": "180 ml",
+    "category": "care",
+    "asset": "assets/products/p1034.webp",
+    "dimensions": [
+      1000,
+      800
+    ],
+    "bytes": 15208,
+    "source_page": "https://www.shwapno.com/sunsilk-lusciously-thick-and-long-shampoo-18010ml-2",
+    "source_image": "https://d2t8nl1y0ie1km.cloudfront.net/images/thumbs/67dab6d2ac5a5cedd1d7d83c_Sunsilk-Lusciously-Thick-Long-Shampoo-18010ml_2.webp",
+    "source_name": "Sunsilk Thick & Long Shampoo 180ml",
+    "match": "product photo; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1035",
+    "brand": "Pepsodent",
+    "name": "Germicheck Toothpaste",
+    "unit": "140 g",
+    "category": "care",
+    "asset": "assets/products/p1035.jpg",
+    "dimensions": [
+      1000,
+      1000
+    ],
+    "bytes": 96017,
+    "source_page": "https://ushopbd.com/",
+    "source_image": "https://ushopbd.com/cdn/shop/files/HeroImage01-Pep-Pack-140g-1000-X1000-px.jpg?v=1745900691",
+    "source_name": "Pepsodent germicheck toothpaste 140g Bangladesh",
+    "match": "product photo; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1036",
+    "brand": "Dettol",
+    "name": "Original Handwash",
+    "unit": "200 ml",
+    "category": "care",
+    "asset": "assets/products/p1036.webp",
+    "dimensions": [
+      1000,
+      801
+    ],
+    "bytes": 50726,
+    "source_image": "https://d2t8nl1y0ie1km.cloudfront.net/images/67483ead4a2e041e5621228a_Dettol-Liquid-Hand-wash-200ml-Original-Pump_1.webp",
+    "source_page": "https://d2t8nl1y0ie1km.cloudfront.net/",
+    "source_name": "Original Handwash",
+    "match": "product photograph; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1037",
+    "brand": "Vim",
+    "name": "Dishwashing Liquid",
+    "unit": "500 ml",
+    "category": "home",
+    "asset": "assets/products/p1037.jpg",
+    "dimensions": [
+      386,
+      420
+    ],
+    "bytes": 16948,
+    "source_page": "https://farmersbestbd.com/shop/offers/special-grocery-offer/vim-dishwashing-liquid-500gm/",
+    "source_image": "https://farmersbestbd.com/wp-content/uploads/2020/09/Vim-liq.jpg",
+    "source_name": "Vim Dishwashing Liquid",
+    "match": "product photo; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1038",
+    "brand": "Wheel",
+    "name": "Washing Powder",
+    "unit": "1 kg",
+    "category": "home",
+    "asset": "assets/products/p1038.png",
+    "dimensions": [
+      386,
+      420
+    ],
+    "bytes": 100095,
+    "source_page": "https://farmersbestbd.com/shop/offers/special-grocery-offer/wheel-washing-powder-2in1-clean-fresh-1-kg/",
+    "source_image": "https://farmersbestbd.com/wp-content/uploads/2020/09/HOCL12-1000.png",
+    "source_name": "Wheel Washing Powder 2in1 Clean & Fresh",
+    "match": "product photo; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1039",
+    "brand": "Harpic",
+    "name": "Power Plus Toilet Cleaner",
+    "unit": "500 ml",
+    "category": "home",
+    "asset": "assets/products/p1039.png",
+    "dimensions": [
+      386,
+      420
+    ],
+    "bytes": 76451,
+    "source_page": "https://farmersbestbd.com/shop/offers/special-grocery-offer/harpic-power-plus-500ml/",
+    "source_image": "https://farmersbestbd.com/wp-content/uploads/2020/11/HOCL37-500.png",
+    "source_name": "Harpic Power Plus",
+    "match": "product photo; packaging may vary",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "P1040",
+    "brand": "ACI",
+    "name": "Aerosol Insect Spray",
+    "unit": "475 ml",
+    "category": "home",
+    "asset": "assets/products/p1040.png",
+    "dimensions": [
+      386,
+      420
+    ],
+    "bytes": 41846,
+    "source_page": "https://farmersbestbd.com/shop/household/hygiene/aci-aerosol-spray-475ml/",
+    "source_image": "https://farmersbestbd.com/wp-content/uploads/2020/10/HOCL22-475.png",
+    "source_name": "ACI Aerosol Insect Spray",
+    "match": "product photo; packaging may vary",
+    "retrieved": "2026-12-04"
+  }
+]

@@ -1,0 +1,50 @@
+name: shwapno_app
+description: Bazar-Sodai Smart Shopping with Firebase and Gemini AI.
+publish_to: 'none'
+version: 5.0.0+5
+
+environment:
+  sdk: '>=3.12.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  # Firebase: login + realtime database shared by both phones
+  firebase_core: ^5.1.0
+  firebase_auth: ^7.0.1
+  cloud_firestore: ^7.1.0
+  # Gemini through Firebase AI Logic (no private Gemini key in the app)
+  firebase_ai: ^5.2.0
+  firebase_app_check: ^0.5.2
+  # State management
+  provider: ^6.1.2
+  # Camera barcode scanner (Google ML Kit)
+  mobile_scanner: ^7.5.0
+  image_picker: ^1.1.2
+  image: ^4.5.4
+  # Draws EAN-13 barcodes for every product
+  barcode_widget: ^2.0.4
+  # Live delivery map (OpenStreetMap, free) + rider GPS
+  flutter_map: ^8.4.0
+  latlong2: ^0.9.1
+  geolocator: ^14.1.2
+  # Small helpers
+  shared_preferences: ^2.3.2
+  crypto: ^3.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/products/
+  fonts:
+    - family: NotoSansBengali
+      fonts:
+        - asset: assets/fonts/NotoSansBengali.ttf
